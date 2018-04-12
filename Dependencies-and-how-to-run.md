@@ -1,3 +1,13 @@
+**Dependencies**
+
+Pillow and tkinter required.
+
+To install Pillow:
+
+_pip install pillow_
+
+tkinter should be included in the windows installation of Python 3+.
+
 **_hexholes_cmd.py_ runs from the commandline without UI with the following MANDATORY arguments:**
 
 * -p1 (probability 1, 0.0 < p1 < 1.0)
