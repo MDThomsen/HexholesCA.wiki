@@ -1,4 +1,5 @@
 **hexholes_cmd.py runs from the commandline without UI with the following MANDATORY arguments:**
+
 -p1 (probability 1, 0.0 < p1 < 1.0)
 -p2 (probability 2, 0.0 < p2 < 1.0)
 -p3 (probability 3, 0.0 < p3 < 1.0)
